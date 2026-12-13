@@ -1,7 +1,9 @@
 # Spotlight
-[![main - Bygg, test og deploy](https://github.com/navikt/helse-spotlight/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/helse-spotlight/actions/workflows/main.yml)
+[![main - Bygg, test og deploy](https://github.com/navikt/sp-spotlight/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-spotlight/actions/workflows/main.yml)
 
 Holder oversikt over kommandokjeder som sitter fast i [Spesialist](https://github.com/navikt/helse-spesialist), påminner Spesialist om dem og varsler på Slack.
+
+Imaget heter `sp-spotlight` som repoet, men Nais-applikasjonen heter av historiske grunner `spotlight` og ikke `sp-spotlight`.
 
 ## Hva appen gjør
 
