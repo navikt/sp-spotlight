@@ -1,7 +1,7 @@
 # Spotlight
 [![main - Bygg, test og deploy](https://github.com/navikt/sp-spotlight/actions/workflows/main.yml/badge.svg)](https://github.com/navikt/sp-spotlight/actions/workflows/main.yml)
 
-Holder oversikt over kommandokjeder som sitter fast i [Spesialist](https://github.com/navikt/helse-spesialist), påminner Spesialist om dem og varsler på Slack.
+Holder oversikt over kommandokjeder som sitter fast i [Spesialist](https://github.com/navikt/sp-spesialist), påminner Spesialist om dem og varsler på Slack.
 
 Imaget heter `sp-spotlight` som repoet, men Nais-applikasjonen heter av historiske grunner `spotlight` og ikke `sp-spotlight`.
 
@@ -13,7 +13,7 @@ Imaget heter `sp-spotlight` som repoet, men Nais-applikasjonen heter av historis
 
 ## Integrasjoner
 
-- **Mottar** hendelser om kommandokjeder fra Spesialist, og tidshendelser fra [sprute](https://github.com/navikt/helse-sprute), på rapiden.
+- **Mottar** hendelser om kommandokjeder fra Spesialist, og tidshendelser fra [sprute](https://github.com/navikt/sp-sprute), på rapiden.
 - **Sender** påminnelser (`kommandokjede_påminnelse`) til Spesialist på rapiden.
 - **Poster** meldinger på Slack.
 
