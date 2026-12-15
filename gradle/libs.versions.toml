@@ -1,6 +1,6 @@
 [versions]
 flyway = "13.13.0"
-sykepengerGradlePlugins = "20261213.1900"
+sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
