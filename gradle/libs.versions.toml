@@ -3,7 +3,7 @@ flyway = "13.13.0"
 sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
-rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
+rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026120808331796715208"
 
 postgresql = "org.postgresql:postgresql:42.7.15"
 hikaricp = "com.zaxxer:HikariCP:7.1.0"
