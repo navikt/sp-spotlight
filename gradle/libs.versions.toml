@@ -10,9 +10,9 @@ hikaricp = "com.zaxxer:HikariCP:7.1.0"
 flyway-core = { module = "org.flywaydb:flyway-core", version.ref = "flyway" }
 flyway-databasePostgresql = { module = "org.flywaydb:flyway-database-postgresql", version.ref = "flyway" }
 kotliquery = "com.github.seratch:kotliquery:1.9.1"
-micrometer-registryPrometheus = "io.micrometer:micrometer-registry-prometheus:1.18.0"
+micrometer-registryPrometheus = "io.micrometer:micrometer-registry-prometheus:1.18.1"
 
-logback-classic = "ch.qos.logback:logback-classic:1.6.8"
+logback-classic = "ch.qos.logback:logback-classic:1.6.10"
 logback-logstashEncoder = "net.logstash.logback:logstash-logback-encoder:9.0"
 
 mockk = "io.mockk:mockk:1.14.13"
